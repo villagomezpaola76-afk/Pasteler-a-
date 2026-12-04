@@ -1,0 +1,192 @@
+
+
+
+
+
+:root {
+    --dark-puce: #482A41;
+    --dust-storm: #E2D2C8;
+    --pale-silver: #CEB2BD;
+    --mountbatten-pink: #8E7692;
+    --japanese-violet: #572E54;
+}
+
+
+
+body {
+    font-family: "Roboto Slab", Arial, sans-serif;
+    color: #4a4a4a;
+
+    background-image: url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#inicioSesion {
+    min-height: 100vh;
+    background-image:
+        linear-gradient(
+            rgba(72, 42, 65, 0.30),
+            rgba(72, 42, 65, 0.45)
+        ),
+        url("../img/oo.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+
+
+.login-caja {
+    background-color: rgba(255, 250, 247, 0.96);
+    width: 100%;
+    max-width: 790px;
+    padding: 35px 40px;
+    text-align: center;
+
+    border-radius: 15px;
+    border: 1px solid #CEB2BD;
+
+    box-shadow: 0 10px 35px rgba(72, 42, 65, 0.25);
+}
+
+
+
+.login-subtitulo {
+    color: #8E7692;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+
+
+
+.login-caja h1 {
+    font-family: "Roboto Slab", serif;
+    color: #482A41;
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+
+
+.login-descripcion {
+    color: #8E7692;
+    font-style: italic;
+    font-size: 15px;
+}
+
+
+
+.login-linea {
+    width: 65px;
+    height: 2px;
+    background-color: #CEB2BD;
+    margin: 25px auto;
+}
+
+
+
+
+.login-caja label {
+    display: block;
+    color: #482A41;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+
+
+.login-caja input {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #CEB2BD;
+    border-radius: 6px;
+
+    background-color: #E2D2C8;
+    color: #482A41;
+
+    outline: none;
+    margin-bottom: 18px;
+
+    box-sizing: border-box;
+}
+
+.login-caja input::placeholder {
+    color: #8E7692;
+}
+
+.login-caja input:focus {
+    border-color: #8E7692;
+    box-shadow: 0 0 0 3px rgba(142, 118, 146, 0.15);
+}
+
+
+
+#btnenviar {
+    width: 100%;
+    padding: 13px;
+
+    background-color: #572E54;
+    color: #fff;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+#btnenviar:hover {
+    background-color: #482A41;
+}
+
+
+
+#res {
+    color: #572E54;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+
+.login-final {
+    color: #8E7692;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+
+@media (max-width: 480px) {
+    .login-caja {
+        padding: 35px 23px;
+    }
+
+    .login-caja h1 {
+        font-size: 30px;
+    }
+}
+.login-logo {
+    width: 380px;
+    height: 340px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+    padding: 0px;
+}

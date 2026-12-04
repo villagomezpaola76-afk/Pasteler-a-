@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title>Pastelería Los Flacos - ¡Endulzando tus mejores momentos!</title>
+<script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+<link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="css/inicios.css" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+
+
+</head>
+<body id="page-top">
+    
+<div id="inicioSesion">
+    <div class="login-caja">
+
+<p class="login-subtitulo">BIENVENIDO A</p>
+<img src="img/logo.png" alt="Logo de Pastelería Los Flacos" class="login-logo">
+<h1>Pastelería<br>Los Flacos</h1>
+        
+        <p class="login-descripcion">¡Endulzando tus mejores momentos!
+            
+        </p>
+
+        <div class="login-linea"></div>
+
+        <label for="inputnombre">¿Cómo te llamas?</label>
+
+        <input 
+            type="text" 
+            id="inputnombre" 
+            placeholder="Escribe tu nombre"
+        >
+<br>
+<br>
+        <button id="btnenviar">Entrar</button>
+
+        <p id="res"></p>
+
+    </div>
+</div>
+
+<audio  id="musicaFondo" loop preload="auto">
+    <source src="multimedia/cancion.mp3.mpeg" type="audio/mpeg">
+</audio>
+<div id="contenidoPagina" style="display: none;">
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+
+<p class="visitas">Visitas en este navegador: <span id="visitas">0</span></p>
+    <script>
+        const total= Number(localStorage.getItem('visitas_pagina') || 0) +1;
+        localStorage.setItem('visitas_pagina',total);
+        document.getElementById('visitas').textContent=total;
+    </script>
+<div class="container">
+<a class="navbar-brand fw-bold" href="#page-top">
+    
+<i class="fas fa-birthday-cake me-2"></i>Pastelería Los Flacos
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+Menú <i class="fas fa-bars ms-1"></i>
+</button>
+<div class="collapse navbar-collapse" id="navbarResponsive">
+<ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+<li class="nav-item"><a class="nav-link" href="#nosotros">| Sobre Nosotros |</a></li>
+<li class="nav-item"><a class="nav-link" href="#catalogo">| Catálogo |</a></li>
+<li class="nav-item"><a class="nav-link" href="#decoracion">| Decoración y Más |</a></li>
+<li class="nav-item"><a class="nav-link" href="#carrito">| Carrito |</a>
+<li class="nav-item"><a class="nav-link" href="#sucursales">| Sucursales |</a></li>
+<li class="nav-item"><a class="nav-link" href="#encuesta">| Comentarios</a></li>
+
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<header class="masthead">
+<div class="container">
+    <h3> !Bienvenido <span id="nombreUsuario"></span>! </h3>
+<div class="masthead-subheading">¡Endulzando tus mejores momentos!</div>
+<div class="masthead-heading text-uppercase">Pastelería Los Flacos</div>
+<div class="mb-4">
+
+</div>
+<a class="btn btn-primary btn-xl text-uppercase" href="#catalogo">Conoce nuestros pasteles</a>
+</div>
+</header>
+
+<section class="page-section" id="nosotros">
+<div class="container">
+<div class="text-center">
+<h2 class="section-heading text-uppercase">Conócenos Mejor</h2>
+<h3 class="section-subheading text-muted">Elaborados con amor, creatividad e ingredientes de calidad.</h3>
+</div>
+<div class="row text-center">
+<div class="col-md-4 mi-carrusel-container">
+<div class="mi-carrusel">
+<img src=" img\a.jpg     " alt="Esencia 1" class="active">
+<img src=" img\b.jpg     "  alt="Esencia 2">
+<img src=" img\c.jpg     "  alt="Esencia 3">
+</div>
+<h4 class="my-3">Nuestra Esencia</h4>
+<p class="text-muted">Nacimos con la idea de convertir cada celebración en un recuerdo especial a través de sabores únicos y presentaciones irresistibles.</p>
+</div>
+
+<div class="col-md-4 mi-carrusel-container">
+<div class="mi-carrusel">
+<img src="img/d.jpg" alt="Frescos 1" class="active">
+<img src="img/j.jpg" alt="Frescos 2">
+<img src="img/g.jpg" alt="Frescos 3">
+</div>
+<h4 class="my-3">Siempre Frescos</h4>
+<p class="text-muted">Nuestro objetivo es ofrecer productos frescos, deliciosos y elaborados cuidadosamente para satisfacer los gustos de cada cliente.</p>
+</div>
+
+<div class="col-md-4 mi-carrusel-container">
+<div class="mi-carrusel">
+<img src="img/f.jpg" alt="Ocasión 1" class="active">
+<img src="img/h.jpg" alt="Ocasión 2">
+<img src="img/i.jpg" alt="Ocasión 3">
+</div>
+<h4 class="my-3">Para Toda Ocasión</h4>
+<p class="text-muted">Contamos con una gran variedad de pasteles, cupcakes, galletas y postres para cumpleaños, aniversarios y eventos especiales.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="page-section bg-light-pink" id="catalogo">
+<div class="container">
+<div class="text-center">
+<h2 class="section-heading text-uppercase">Catálogo de Pasteles</h2>
+<h3 class="section-subheading text-muted">Conoce nuestros pasteles de temporada y favoritos.</h3>
+</div>
+<div class="row g-4">
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/fresa.jpg" class="card-img-top" alt="Pastel de Fresa">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Fresa</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de vainilla con relleno de crema y fresas naturales, cubierto con crema batida.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$352 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/oreo.jpg" class="card-img-top" alt="Pastel de Oreo">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Oreo</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de chocolate con relleno cremoso de queso crema y galletas Oreo trituradas.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$232 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/zanahoria.jpg" class="card-img-top" alt="Pastel de Zanahoria">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Zanahoria</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de zanahoria con un toque de canela y nueces, cubierto con betún de queso crema.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$290 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/frambuesa.jpg" class="card-img-top" alt="Tarta de queso con frambuesas">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Tarta de Queso con Frambuesas</h5>
+<p class="card-text text-muted small flex-grow-1">Pastel cremoso de queso cubierto de frambuesas naturales y mermelada artesanal.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$320 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/calabaza.jpg" class="card-img-top" alt="Pastel de Calabaza">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Calabaza</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de calabaza con especias de canela y nuez moscada, cubierto con betún de queso crema.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$180 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/red.jpg" class="card-img-top" alt="Pastel de Red Velvet">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Red Velvet</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de chocolate suave con un toque de vainilla y relleno cremoso de queso crema.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$310 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/chocolate.jpg" class="card-img-top" alt="Pastel de Chocolate">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Chocolate</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de chocolate intenso con relleno de crema de chocolate y cubierta de ganache.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$250 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/cafe.jpg" class="card-img-top" alt="Pastel de Café">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Café</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de vainilla con un toque de café, relleno de crema de moka y cubierto con betún de café.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$270 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="card h-100 cake-card shadow-sm">
+<img src="img/limon.jpg" class="card-img-top" alt="Pastel de Limón">
+<div class="card-body d-flex flex-column">
+<h5 class="card-title fw-bold">Pastel de Limón</h5>
+<p class="card-text text-muted small flex-grow-1">Pan de vainilla con esencia y jugo de limón natural, cubierto con un glaseado cítrico.</p>
+<div class="d-flex justify-content-between align-items-center mt-3">
+<span class="badge price-badge">$260 MXN</span>
+<span class="text-success small fw-bold"><i class="fas fa-check-circle"></i> Disponible</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="page-section" id="decoracion">
+<div class="container">
+<div class="text-center">
+<h2 class="section-heading text-uppercase">Decoración & Accesorios para Fiestas</h2>
+<h3 class="section-subheading text-muted">Haz clic en cada categoría para consultar productos y disponibilidad.</h3>
+</div>
+<div class="row">
+
+<div class="col-lg-4 col-sm-6 mb-4">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalVelas">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/velas.png" alt="Velas Cumpleañeras" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Velas Cumpleañeras</div>
+<div class="portfolio-caption-subheading text-muted">Desde $25 MXN</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 mb-4">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalGorritos">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/gorritos.jpg" alt="Gorritos de Fiesta" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Gorritos de Fiesta</div>
+<div class="portfolio-caption-subheading text-muted">Desde $45 MXN</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 mb-4">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalHalloween">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/halloween.jpg" alt="Decoración Halloween" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Decoración Halloween</div>
+<div class="portfolio-caption-subheading text-muted">Desde $60 MXN</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalNavidad">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/arbolitos.jpg" alt="Especial Navideño" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Especial Navideño</div>
+<div class="portfolio-caption-subheading text-muted">Desde $65 MXN</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6 mb-4 mb-sm-0">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalBanderines">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/banderines.jpg" alt="Banderines" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Banderines</div>
+<div class="portfolio-caption-subheading text-muted">Desde $35 MXN</div>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4 col-sm-6">
+<div class="portfolio-item">
+<a class="portfolio-link" data-bs-toggle="modal" href="#modalAnioNuevo">
+<div class="portfolio-hover">
+<div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+</div>
+<img class="img-fluid portfolio-img" src="img/año.jpg" alt="Año Nuevo" />
+</a>
+<div class="portfolio-caption">
+<div class="portfolio-caption-heading">Año Nuevo</div>
+<div class="portfolio-caption-subheading text-muted">Desde $30 MXN</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="page-section bg-light-pink" id="carrito">
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="section-heading text-uppercase">Mi Carrito</h2>
+<h3 class="section-subheading text-muted">Ingresa la cantidad de productos que deseas comprar.</h3>
+</div>
+
+
+<div class="row align-items-stretch mb-4">
+
+<div class="col-md-6 mb-4 mb-md-0">
+<div class="card shadow-sm p-4 h-100">
+<h4 class="fw-bold mb-3 text-center">Catálogo de Pasteles</h4>
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Fresa" id="n1">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Oreo" id="n2">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Zanahoria" id="n3">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Tarta de Queso con Frambuesas" id="n4">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Calabaza" id="n5">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Red Velvet" id="n6">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Chocolate" id="n7">
+<input type="number" min="0" class="form-control mb-3 importe-producto" placeholder="Pastel de Café" id="n8">
+<input type="number" min="0" class="form-control mb-0 importe-producto" placeholder="Pastel de Limón" id="n9">
+</div>
+</div>
+
+
+<div class="col-md-6">
+<div class="card shadow-sm p-4 h-100">
+<h4 class="fw-bold mb-3 text-center">Decoración y Más</h4>
+<div class="row g-2">
+<div class="col-sm-6">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Velas números (0 al 9)" id="n10">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Bengalas mágicas doradas" id="n11">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Gorritos con brillos (6 pzas)" id="n12">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Sombreritos pompones" id="n13">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Coronas Rey/Reina cartón" id="n14">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Toppers fantasmitas (4 pzas)" id="n15">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Letrero Happy Birthday" id="n16">
+<input type="number" min="0" class="form-control mb-0 importe-producto" placeholder="Banderines kraft" id="n17">
+</div>
+<div class="col-sm-6">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Topper acrílico brillante" id="n18">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Topper Feliz Año Nuevo" id="n19">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Galletas medianoche" id="n20">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Globos decorativos" id="n21">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Sprinkles dorados/plateados" id="n22">
+<input type="number" min="0" class="form-control mb-2 importe-producto" placeholder="Figuras navideñas" id="n23">
+<input type="number" min="0" class="form-control mb-0 importe-producto" placeholder="Sprinkles copos/bastones" id="n24">
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="row justify-content-center">
+<div class="col-md-6 text-center">
+<div class="card shadow-sm p-4">
+<label for="total" class="fw-bold mb-2">TU CARRITO ACUMULA LA CANTIDAD DE $</label>
+<input type="number" id="total" class="form-control text-center fw-bold fs-4 mb-3" readonly disabled>
+
+<div id="res" class="text-danger fw-bold mb-3"></div>
+
+<div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+<button id="pagar" class="btn btn-primary btn-xl text-uppercase px-5">Ver cantidad</button>
+<button id="comprar" class="btn btn-success btn-xl text-uppercase px-5" style="display: none;">Comprar</button>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<section class="page-section bg-light-pink" id="sucursales">
+<div class="container">
+<div class="text-center">
+<h2 class="section-heading text-uppercase">Nuestras Sucursales</h2>
+<h3 class="section-subheading text-muted">Visítanos y disfruta de nuestros postres recién horneados.</h3>
+</div>
+<div class="row g-4 justify-content-center">
+<div class="col-md-5">
+<div class="card border-0 shadow-sm h-100 text-center p-4">
+<div class="card-body">
+<i class="fas fa-store fa-3x text-pink-custom mb-3"></i>
+<h4 class="fw-bold">Sucursal Centro</h4>
+<div id="mapa">
+            <iframe
+                src="https://maps.google.com/maps?q=Avenida%20Jos%C3%A9%20L%C3%B3pez%20Portillo%20228%20A%2C%20Zacuauhtitla%2C%20Coacalco%2C%20Estado%20de%20M%C3%A9xico&output=embed">
+            </iframe>
+        </div>
+        <br>
+        <br>
+<p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i> Av. Principal #123, Col. Centro</p>
+<p class="text-muted mb-0"><i class="fas fa-clock me-1"></i> Lunes a Domingo: 9:00 AM - 8:00 PM</p>
+</div>
+</div>
+</div>
+<div class="col-md-5">
+<div class="card border-0 shadow-sm h-100 text-center p-4">
+<div class="card-body">
+<i class="fas fa-store-alt fa-3x text-pink-custom mb-3"></i>
+<h4 class="fw-bold">Sucursal Norte</h4>
+<div id="mapa">
+            <iframe
+                src="https://maps.google.com/maps?q=Avenida%20Jos%C3%A9%20L%C3%B3pez%20Portillo%20228%20A%2C%20Zacuauhtitla%2C%20Coacalco%2C%20Estado%20de%20M%C3%A9xico&output=embed">
+            </iframe>
+        </div>
+        <br>
+        <br>
+<p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i> Blvd. Las Flores #456, Plaza Dulce</p>
+<p class="text-muted mb-0"><i class="fas fa-clock me-1"></i> Lunes a Sábado: 10:00 AM - 9:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="page-section" id="encuesta">
+<div class="container">
+<div class="text-center">
+<h2 class="section-heading text-uppercase">Comentarios y Sugerencias</h2>
+<h3 class="section-subheading text-muted">¡Tu opinión es muy importante para nosotros!</h3>
+</div>
+<div class="row justify-content-center">
+<div class="col-lg-6">
+<div class="survey-box p-4 p-md-5 rounded-4 shadow-sm">
+<form id="formEncuesta">
+<div class="mb-4">
+<label class="form-label fw-bold d-block text-center mb-3">¿Cómo te sientes con nuestro servicio?</label>
+<div class="d-flex justify-content-around flex-wrap gap-2">
+<div class="form-check">
+<input class="form-check-input" type="radio" name="satisfaccion" id="satExcelente" value="Excelente" required>
+<label class="form-check-label" for="satExcelente">Excelente :)</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" type="radio" name="satisfaccion" id="satBueno" value="Bueno">
+<label class="form-check-label" for="satBueno">Bueno :|</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" type="radio" name="satisfaccion" id="satMalo" value="Malo">
+<label class="form-check-label" for="satMalo">Malo :(</label>
+</div>
+</div>
+</div>
+<div class="mb-4">
+<label for="comentarioInput" class="form-label fw-bold">¿Tienes algún comentario o sugerencia?</label>
+<textarea class="form-control" id="comentarioInput" rows="4" placeholder="Escribe aquí tus comentarios..."></textarea>
+</div>
+<div class="text-center">
+<button type="submit" class="btn btn-primary btn-xl text-uppercase">Enviar comentarios</button>
+</div>
+<div id="mensajeEncuesta" class="text-center fw-bold mt-3 text-success"></div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer py-4">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-4 text-lg-start">2026 Pastelería Los Flacos. Todos los derechos reservados.</div>
+<div class="col-lg-4 my-3 my-lg-0 text-center">
+<a class="btn btn-light btn-social mx-2" href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a class="btn btn-light btn-social mx-2" href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a class="btn btn-light btn-social mx-2" href="https://www.tiktok.com/" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+</div>
+<div class="col-lg-4 text-lg-end">
+<span>¡Endulzando tus mejores momentos!</span>
+</div>
+</div>
+</div>
+</footer>
+
+<div class="portfolio-modal modal fade" id="modalGorritos" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">Gorritos de Fiesta</h3>
+<p class="text-muted mb-4">Consulta nuestro catálogo y disponibilidad.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/brillitos.jpg" class="stock-thumb" alt="Gorritos">
+<span>Gorritos festivos con brillos (Paquete con 6)</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/pompon.jpg" class="stock-thumb" alt="Sombreritos">
+<span>Sombreritos de cono con pompones pastel</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/corona.jpg" class="stock-thumb" alt="Coronas">
+<span>Coronas de Rey/Reina de Cartón Brillante</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="portfolio-modal modal fade" id="modalHalloween" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">Decoración Halloween</h3>
+<p class="text-muted mb-4">Toppers comestibles y figuras para tus postres.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/fantasma.jpg" class="stock-thumb" alt="Fantasmitas">
+<span>Toppers de fantasmitas (Set de 4)</span>
+</div>
+<span class="badge bg-danger">No disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/ojo.jpg" class="stock-thumb" alt="Ojos de gomita">
+<span>Ojos de gomita espeluznantes (Frasco)</span>
+</div>
+<span class="badge bg-danger">No disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/c2.jpg" class="stock-thumb" alt="Calabazas">
+<span>Calabazas miniatura de chocolate decorativo</span>
+</div>
+<span class="badge bg-danger">No disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="portfolio-modal modal fade" id="modalBanderines" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">Banderines 'Happy Birthday'</h3>
+<p class="text-muted mb-4">Mini letreros de madera y papel decorativo.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/happy.jpg" class="stock-thumb" alt="Letrero">
+<span>Mini letrero de madera 'Happy Birthday'</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/kraft.jpg" class="stock-thumb" alt="Banderines kraft">
+<span>Banderines de papel kraft personalizados</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/acrilico.jpg" class="stock-thumb" alt="Topper acrílico">
+<span>Topper acrílico brillante (oro rosa, oro, negro o plata)</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="portfolio-modal modal fade" id="modalAnioNuevo" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">¡Feliz Año Nuevo!</h3>
+<p class="text-muted mb-4">Artículos para recibir el 2027 con mucha energía.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/felizaño.jpg" class="stock-thumb" alt="Topper">
+<span>Topper de pastel 'Feliz Año Nuevo' dorado</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/galleta.jpg" class="stock-thumb" alt="Galletas">
+<span>Galletas nostálgicas para medianoche</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/globo.jpg" class="stock-thumb" alt="Globos">
+<span>Globos decorativos</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-3">
+<img src="img/frasco.jpg" class="stock-thumb" alt="Sprinkles">
+<span>Sprinkles metálicos dorados y plateados (Frasco)</span>
+</div>
+<span class="badge bg-success">Disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="portfolio-modal modal fade" id="modalVelas" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">Velas Cumpleañeras</h3>
+<p class="text-muted mb-4">Velas de números y bengalas mágicas de colores para pedir tu deseo.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<img src="img/numeros.jpg" class="stock-thumb" alt="Velas decorativas">    
+<span>Velas de números metálicas (0 al 9)</span>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<img src="img/bangas.jpg" class="stock-thumb" alt="Bengalas">    
+<span>Bengalas mágicas de chispas doradas</span>
+<span class="badge bg-success">Disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="portfolio-modal modal fade" id="modalNavidad" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body text-center pb-5">
+<h3 class="text-uppercase mb-2">Especial Navideño</h3>
+<p class="text-muted mb-4">Arbolitos de azúcar, sprinkles de nieve y muñecos de jengibre.</p>
+<div class="list-group text-start mx-auto" style="max-width: 550px;">
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<img src="img/arbolitos.jpg" class="stock-thumb" alt="Arbolitos de azucar">    
+<span>Set de figuras navideñas comestibles</span>
+<span class="badge bg-success">Disponible</span>
+</div>
+<div class="list-group-item d-flex justify-content-between align-items-center">
+<img src="img/copos.jpg" class="stock-thumb" alt="Sprinkles">    
+<span>Sprinkles copos de nieve y bastones</span>
+<span class="badge bg-success">Disponible</span>
+</div>
+</div>
+<button class="btn btn-primary mt-4" data-bs-dismiss="modal">Cerrar</button>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+const nombre = document.getElementById("inputnombre");
+const enviar = document.getElementById("btnenviar");
+const inicioSesion = document.getElementById("inicioSesion");
+const contenido = document.getElementById("contenidoPagina");
+const resultado = document.getElementById("res");
+
+document.getElementById("nombreUsuario").textContent =
+localStorage.getItem("nombreguardado") || "";
+
+enviar.addEventListener("click", () => {
+
+const nombreIngresado = nombre.value.trim();
+
+if (nombreIngresado === "") {
+resultado.textContent = "Escribe tu nombre para continuar.";
+return;
+}
+
+localStorage.setItem("nombreguardado", nombreIngresado);
+
+inicioSesion.style.display = "none";
+contenido.style.display = "block";
+
+document.getElementById("nombreUsuario").textContent = nombreIngresado;
+
+});
+
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script/inicio.js"></script>
+
+<script src="script/scripts.js"></script>
+<script src="script/carrusel.js"></script>
+
+<script src="script/carrito.js"></script>
+
+
+</body>
+</html>

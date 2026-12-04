@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resumen de Compra</title>
+    <link href="css/ticket.css" rel="stylesheet">
+    <style>
+    	.lo {
+
+    background-color: rgba(255, 250, 247, 0.96);
+    width: 100%;
+    max-width: 790px;
+    padding: 35px 40px;
+    text-align: center;
+
+    border-radius: 15px;
+    border: 1px solid #CEB2BD;
+
+    box-shadow: 0 10px 35px rgba(72, 42, 65, 0.25);
+}
+
+    </style>
+</head>
+<body>
+	<center>
+<div class="lo">
+    <h2>¡Pedido Registrado!</h2>
+
+    <h3 id="agradecimiento">¡Gracias por tu compra!</h3>
+
+    <p>El total a pagar es:</p>
+
+    <p class="resultado" id="textoRecibido">Esperando datos...</p>
+
+    <h3>Código de barras para pagar en sucursal</h3>
+
+    <img src="img/cb.webp"
+    alt="Código de barras para pagar en sucursal"
+    class="codigo-barras">
+
+    <a href="index.html">Volver</a>
+</div>
+</center>
+    <script>
+        const contenedorTexto = document.getElementById('textoRecibido');
+        const contenedorNombre = document.getElementById('agradecimiento');
+
+        const totalRecuperado = localStorage.getItem('totalGuardado');
+        const nombreRecuperado = localStorage.getItem('nombreCliente');
+
+        if (nombreRecuperado) {
+            contenedorNombre.textContent = `¡Gracias, ${nombreRecuperado}, por tu compra!`;
+        }
+
+        if (totalRecuperado) {
+            contenedorTexto.textContent = `$ ${totalRecuperado}`;
+        } else {
+            contenedorTexto.textContent = "[No se registró compra]";
+        }
+    </script>
+
+</body>
+</html>

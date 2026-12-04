@@ -1,0 +1,62 @@
+:root {
+--pink-primary: #f7b2bd;
+--pink-hover: #e598a4;
+--pink-bg: #fcf4f6;
+--slate-dark: #5D6B6B;
+}
+
+body {
+font-family: "Roboto Slab", Arial, sans-serif;
+color: #4a4a4a;
+background-color: var(--pink-bg);
+text-align: center;
+padding: 5rem 1rem;
+}
+
+h2 {
+font-family: "Montserrat", sans-serif;
+color: var(--slate-dark);
+font-size: 2.3rem;
+font-weight: 700;
+margin-bottom: 2rem;
+}
+
+p {
+font-size: 1.1rem;
+margin-bottom: 1.5rem;
+}
+
+.resultado {
+background-color: #ffffff;
+color: var(--slate-dark);
+border: 2px solid var(--pink-primary);
+border-radius: 15px;
+padding: 1.5rem;
+font-size: 1.8rem;
+font-weight: 700;
+max-width: 400px;
+margin: 2rem auto;
+}
+
+a {
+display: inline-block;
+background-color: var(--pink-primary);
+color: #ffffff;
+text-decoration: none;
+font-family: "Montserrat", sans-serif;
+font-weight: 700;
+padding: 1rem 2rem;
+border-radius: 30px;
+margin-top: 1.5rem;
+}
+
+a:hover {
+background-color: var(--pink-hover);
+color: #ffffff;
+}
+.codigo-barras {
+width: 300px;
+height: auto;
+display: block;
+margin: 2rem auto;
+}
