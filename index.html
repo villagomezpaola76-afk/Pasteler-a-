@@ -46,7 +46,7 @@
 </div>
 
 <audio  id="musicaFondo" loop preload="auto">
-    <source src="canción.mp3" type="audio/mpeg">
+    <source src="musica.mp3" type="audio/mpeg">
 </audio>
 <div id="contenidoPagina" style="display: none;">
 
@@ -782,8 +782,9 @@ contenido.style.display = "block";
 document.getElementById("nombreUsuario").textContent = nombreIngresado;
 
 const musica = document.getElementById("musicaFondo");
+musica.load();
 musica.play().catch(error => {
-    console.log("No se pudo reproducir la canción:", error);
+    console.log("No se pudo reproducir la canción. Revisa que musica.mp3 esté junto a index.html.", error);
 });
 
 });
